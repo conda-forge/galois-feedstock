@@ -1,5 +1,5 @@
 {% set name = "galois" %}
-{% set version = "0.4.12" %}
+{% set version = "0.4.13" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/galois-{{ version }}.tar.gz
-  sha256: f1ce3a5b03f35b7f849e3945583a75a2415947a502acc9d630cbda17517fbec4
+  sha256: 359b9a4a0c781b0f13e463eabe0202fc1521a30cae14571f6efd7a040f9c95a7
 
 build:
   noarch: python
